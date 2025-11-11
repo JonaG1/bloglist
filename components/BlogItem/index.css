@@ -1,0 +1,17 @@
+.blog_project_list {
+  width: 75vw;
+  padding: 15px;
+  margin: 10px;
+  border-bottom: 2px;
+  border-style: solid;
+  border-color: #9aa5b1;
+  border-top: 0px;
+  border-right: 0px;
+  border-left: 0px;
+}
+
+.blog_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}

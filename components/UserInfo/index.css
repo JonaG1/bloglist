@@ -1,0 +1,11 @@
+.profile_info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile_pic {
+  height: 100px;
+  width: 100px;
+}
